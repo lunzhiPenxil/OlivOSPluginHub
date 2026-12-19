@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "TodayHistory",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/TodayHistory/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "TodayHistory-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "TodayHistory.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/TodayHistory-v0/TodayHistory.opk",
+      "size": 906,
+      "sha256": "56bb0c32d5cb36bd68f2ad201ad60378974a105b9739360fe54fd0c3a700aacb",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #105）",
+      "published_at": "2026-12-19T11:37:33Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#105（原作者可认领/下架）"
+}

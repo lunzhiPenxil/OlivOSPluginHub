@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "arkdeck",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/arkdeck/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "arkdeck-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "arkdeck.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/arkdeck-v0.0.1/arkdeck.opk",
+      "size": 13857,
+      "sha256": "8552cfd48538b813ecf7d1202691fcd5778aa7a362eed50c97c379d8b18bcc9e",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #368）",
+      "published_at": "2026-12-19T11:18:58Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#368（原作者可认领/下架）"
+}

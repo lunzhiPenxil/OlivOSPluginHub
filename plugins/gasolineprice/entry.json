@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "gasolineprice",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/gasolineprice/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "gasolineprice-v0.0.1",
+      "version": "0.0.1",
+      "svn": 0,
+      "asset_name": "gasolineprice.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/gasolineprice-v0.0.1/gasolineprice.opk",
+      "size": 2039,
+      "sha256": "bd47418a6661736eeb9b78e5556cf1eebfee9f85ba96589ee62e70c2dffe4fef",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #58）",
+      "published_at": "2026-12-19T11:25:38Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#58（原作者可认领/下架）"
+}

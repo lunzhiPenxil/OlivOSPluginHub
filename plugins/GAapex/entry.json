@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAapex",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAapex/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAapex-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAapex.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAapex-v0/GAapex.opk",
+      "size": 3076,
+      "sha256": "3823af715fb16b1e6de0255bb55df622588454b54d074fef7c8e4790d0d75f80",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #845）",
+      "published_at": "2026-12-19T11:22:48Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#845（原作者可认领/下架）"
+}

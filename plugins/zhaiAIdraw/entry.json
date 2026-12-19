@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiAIdraw",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiAIdraw/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiAIdraw-v1.0.1",
+      "version": "1.0.1",
+      "svn": 2,
+      "asset_name": "zhaiAIdraw.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiAIdraw-v1.0.1/zhaiAIdraw.opk",
+      "size": 1917,
+      "sha256": "7860a33a7ed1527ee40674fcb2c72fa760afaf67df65df1a22090b42c11556be",
+      "changelog": "原论坛版本 v1.0.1 归档（论坛帖 #349）",
+      "published_at": "2026-12-19T11:38:19Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#349（原作者可认领/下架）"
+}

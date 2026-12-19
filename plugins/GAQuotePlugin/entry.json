@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAQuotePlugin",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAQuotePlugin/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAQuotePlugin-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAQuotePlugin.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAQuotePlugin-v0/GAQuotePlugin.opk",
+      "size": 1785,
+      "sha256": "ae3304aac529b26e9853b2fbe775d2204eee277b1332d7687359bef9ee71084d",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #839）",
+      "published_at": "2026-12-19T11:25:24Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#839（原作者可认领/下架）"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Reply",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Reply/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Reply-v0",
+      "version": "0",
+      "svn": 3,
+      "asset_name": "Reply.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Reply-v0/Reply.opk",
+      "size": 4319,
+      "sha256": "52298fcce6f039fb19883b45fa7e038f8946d7671dc723a90008934c7981d468",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #40）",
+      "published_at": "2026-12-19T11:31:56Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#40（原作者可认领/下架）"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "SmartBOT",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/SmartBOT/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "SmartBOT-v1.0.2",
+      "version": "1.0.2",
+      "svn": 94,
+      "asset_name": "SmartBOT.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/SmartBOT-v1.0.2/SmartBOT.opk",
+      "size": 1212,
+      "sha256": "cbc20eac88c21115f5be18000a40e7a3cbb1771b7cd637a74d57b81ea0a4086a",
+      "changelog": "原论坛版本 v1.0.2 归档（论坛帖 #130）",
+      "published_at": "2026-12-19T11:33:03Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#130（原作者可认领/下架）"
+}

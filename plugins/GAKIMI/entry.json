@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAKIMI",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAKIMI/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAKIMI-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAKIMI.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAKIMI-v0/GAKIMI.opk",
+      "size": 7284,
+      "sha256": "51791cd90db9d40948e04b15a15c7046314cb101b6d164f0873b2fd3bc6a1786",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #888）",
+      "published_at": "2026-12-19T11:24:28Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#888（原作者可认领/下架）"
+}

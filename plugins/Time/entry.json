@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Time",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Time/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Time-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "Time.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Time-v0/Time.opk",
+      "size": 927,
+      "sha256": "d620675f93eba83cc907cd73d9da164282487e48fe5d7bb42365058eb9ae2382",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #109）",
+      "published_at": "2026-12-19T11:37:23Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#109（原作者可认领/下架）"
+}

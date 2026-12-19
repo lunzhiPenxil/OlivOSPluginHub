@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "EmojiReply",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/EmojiReply/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "EmojiReply-v0.1.0",
+      "version": "0.1.0",
+      "svn": 1,
+      "asset_name": "EmojiReply.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/EmojiReply-v0.1.0/EmojiReply.opk",
+      "size": 11263,
+      "sha256": "8283b5116f0c400578b176d560ad488d91f79bf2d0ca84a802fc15de625963e1",
+      "changelog": "原论坛版本 v0.1.0 归档（论坛帖 #891）",
+      "published_at": "2026-12-19T11:21:44Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#891（原作者可认领/下架）"
+}

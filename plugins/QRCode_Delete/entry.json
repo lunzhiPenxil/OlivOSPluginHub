@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "QRCode_Delete",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/QRCode_Delete/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "QRCode_Delete-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "QRCode_Delete.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/QRCode_Delete-v1.0.0/QRCode_Delete.opk",
+      "size": 829876,
+      "sha256": "be671f8dbe4ad8d79a0bce04760a30d422e46bfb44ca627707afab80d976140b",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #582）",
+      "published_at": "2026-12-19T11:31:30Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#582（原作者可认领/下架）"
+}

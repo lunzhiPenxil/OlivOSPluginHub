@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "setu",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/setu/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "setu-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "setu.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/setu-v0/setu.opk",
+      "size": 1222,
+      "sha256": "c302cf3e4cc62c48bdbbc5e5ce81e4ac625eb98a897c0d80e9a86dcdb640a6a7",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #133）",
+      "published_at": "2026-12-19T11:32:39Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#133（原作者可认领/下架）"
+}

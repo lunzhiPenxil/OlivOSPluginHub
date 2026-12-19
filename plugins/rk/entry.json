@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "rk",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/rk/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "rk-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "rk.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/rk-v0/rk.opk",
+      "size": 6596,
+      "sha256": "fad38119d192ceefa651d1835da7ccd91246c94833721f12fafa643396815cf7",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #510）",
+      "published_at": "2026-12-19T11:32:16Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#510（原作者可认领/下架）"
+}

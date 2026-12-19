@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DriftBottle",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DriftBottle/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DriftBottle-v1",
+      "version": "1",
+      "svn": 1,
+      "asset_name": "DriftBottle.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DriftBottle-v1/DriftBottle.opk",
+      "size": 2566,
+      "sha256": "a2206af4dc674f98bf0a81f7052c6fcb442788db99ad2effc47ccc687508ebf7",
+      "changelog": "原论坛版本 v1 归档（论坛帖 #153）",
+      "published_at": "2026-12-19T11:21:22Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#153（原作者可认领/下架）"
+}

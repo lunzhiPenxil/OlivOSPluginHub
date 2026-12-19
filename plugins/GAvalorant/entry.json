@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAvalorant",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAvalorant/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAvalorant-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAvalorant.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAvalorant-v0/GAvalorant.opk",
+      "size": 2119,
+      "sha256": "4d2a0c6a36a955dbfb61da706e538ea8fc6a8c6fbdf7835f7044ff6d35e0458a",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #846）",
+      "published_at": "2026-12-19T11:26:01Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#846（原作者可认领/下架）"
+}

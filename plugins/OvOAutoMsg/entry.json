@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OvOAutoMsg",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OvOAutoMsg/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OvOAutoMsg-v1.1",
+      "version": "1.1",
+      "svn": 2,
+      "asset_name": "OvOAutoMsg.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OvOAutoMsg-v1.1/OvOAutoMsg.opk",
+      "size": 2141,
+      "sha256": "2c1de5488c6359e7dda46d13ba5170ced490a3f2d0b8d25ac5b760c49d03405f",
+      "changelog": "原论坛版本 v1.1 归档（论坛帖 #148）",
+      "published_at": "2026-12-19T11:31:07Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#148（原作者可认领/下架）"
+}

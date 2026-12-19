@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "HunterSupply",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/HunterSupply/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "HunterSupply-v1.17.12",
+      "version": "1.17.12",
+      "svn": 42,
+      "asset_name": "HunterSupply.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/HunterSupply-v1.17.12/HunterSupply.opk",
+      "size": 91734,
+      "sha256": "8967c02f98b3e9303bdd3bcd92adb578665727ade70d130f6a43bec0ce538c04",
+      "changelog": "原论坛版本 v1.17.12 归档（论坛帖 #952）",
+      "published_at": "2026-12-19T11:27:19Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#952（原作者可认领/下架）"
+}

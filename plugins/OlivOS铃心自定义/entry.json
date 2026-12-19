@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOS铃心自定义",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivOS铃心自定义/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivOS铃心自定义-v3.4.1",
+      "version": "3.4.1",
+      "svn": 7,
+      "asset_name": "OlivOS铃心自定义.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivOS%E9%93%83%E5%BF%83%E8%87%AA%E5%AE%9A%E4%B9%89-v3.4.1/OlivOS.opk",
+      "size": 4606487,
+      "sha256": "127c7ce51fcc71b0728a4e87767988d7e4a736ba7abd0a52ca3310b4978bd453",
+      "changelog": "原论坛版本 v3.4.1 归档（论坛帖 #608）",
+      "published_at": "2026-12-19T11:30:53Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#608（原作者可认领/下架）"
+}

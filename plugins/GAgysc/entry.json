@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAgysc",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAgysc/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAgysc-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAgysc.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAgysc-v0/GAgysc.opk",
+      "size": 1596,
+      "sha256": "9b228e758098046580ba17a50eea35e8603ccf4ccc9b01d73e939852b0a14e75",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #843）",
+      "published_at": "2026-12-19T11:24:09Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#843（原作者可认领/下架）"
+}

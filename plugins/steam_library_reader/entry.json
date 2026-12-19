@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "steam_library_reader",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/steam_library_reader/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "steam_library_reader-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "steam_library_reader.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/steam_library_reader-v1.0.0/steam_library_reader.opk",
+      "size": 9510,
+      "sha256": "6236e4488aea18304f424b33a090f225bcee0facf208f0cb6c15a44a11231e97",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #900）",
+      "published_at": "2026-12-19T11:36:49Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#900（原作者可认领/下架）"
+}

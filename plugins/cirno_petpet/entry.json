@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "cirno_petpet",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/cirno_petpet/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "cirno_petpet-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "cirno_petpet.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/cirno_petpet-v0.0.1/cirno_petpet.opk",
+      "size": 3968,
+      "sha256": "e40cddb2fe910f76ca4c1a401637e1875d7078f79cea767a0199ce88bcfb76b0",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #665）",
+      "published_at": "2026-12-19T11:19:48Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#665（原作者可认领/下架）"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiRecall",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiRecall/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiRecall-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "zhaiRecall.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiRecall-v1.0.0/zhaiRecall.opk",
+      "size": 971,
+      "sha256": "74634e1baa90a660964ec805fca35fefc2026e214e2d750fe30e077eb17a642d",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #376）",
+      "published_at": "2026-12-19T11:39:30Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#376（原作者可认领/下架）"
+}

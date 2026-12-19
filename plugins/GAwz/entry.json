@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAwz",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAwz/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAwz-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAwz.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAwz-v0/GAwz.opk",
+      "size": 2316,
+      "sha256": "8f2bdaa30707dbb4427205c75d4314cd82eee03c465900458d41e3e63c0f2b24",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #842）",
+      "published_at": "2026-12-19T11:26:25Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#842（原作者可认领/下架）"
+}

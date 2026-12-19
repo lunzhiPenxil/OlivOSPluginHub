@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "homo",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/homo/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "homo-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "homo.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/homo-v0/homo.opk",
+      "size": 4337,
+      "sha256": "afe94ed8e86e2c5f122a9466663333d663a847cf5de0f89c7a714aace4c41eab",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #151）",
+      "published_at": "2026-12-19T11:27:04Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#151（原作者可认领/下架）"
+}

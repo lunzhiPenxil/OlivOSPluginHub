@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GA2048",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GA2048/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GA2048-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GA2048.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GA2048-v0/GA2048.opk",
+      "size": 5162,
+      "sha256": "5d969af5bf4d678c49ff4095485b54edd83ae351519e2a3f10b6b4a608f9b340",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #894）",
+      "published_at": "2026-12-19T11:22:39Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#894（原作者可认领/下架）"
+}

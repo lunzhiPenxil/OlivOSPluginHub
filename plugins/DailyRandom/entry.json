@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DailyRandom",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DailyRandom/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DailyRandom-v0.6.1",
+      "version": "0.6.1",
+      "svn": 23,
+      "asset_name": "DailyRandom.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DailyRandom-v0.6.1/DailyRandom.opk",
+      "size": 45540,
+      "sha256": "454aa5363d6f36a9ba49d2c5d5d94499971f53e9a5c9d57e22e20c05ce00f15a",
+      "changelog": "原论坛版本 v0.6.1 归档（论坛帖 #905）",
+      "published_at": "2026-12-19T11:20:23Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#905（原作者可认领/下架）"
+}

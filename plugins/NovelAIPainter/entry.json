@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "NovelAIPainter",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/NovelAIPainter/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "NovelAIPainter-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "NovelAIPainter.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/NovelAIPainter-v1.0.0/NovelAIPainter.opk",
+      "size": 27932,
+      "sha256": "051316a2456874d5e008e92a69b59278cfebdd367379d59e0022db17d62f344b",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #928）",
+      "published_at": "2026-12-19T11:29:41Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#928（原作者可认领/下架）"
+}

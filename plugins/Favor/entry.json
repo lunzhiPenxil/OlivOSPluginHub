@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Favor",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Favor/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Favor-v0",
+      "version": "0",
+      "svn": 3,
+      "asset_name": "Favor.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Favor-v0/Favor.opk",
+      "size": 5059,
+      "sha256": "83d81f0e6852b6de1b413b9a2580d3266527135c30205ace0ef40f44782c0506",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #67）",
+      "published_at": "2026-12-19T11:21:52Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#67（原作者可认领/下架）"
+}

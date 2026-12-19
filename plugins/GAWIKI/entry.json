@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAWIKI",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAWIKI/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAWIKI-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAWIKI.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAWIKI-v0/GAWIKI.opk",
+      "size": 4798,
+      "sha256": "d337c77803f6f7c7044f292b21899c706b50cd007a6f400be5d60245d0e104a4",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #893）",
+      "published_at": "2026-12-19T11:26:10Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#893（原作者可认领/下架）"
+}

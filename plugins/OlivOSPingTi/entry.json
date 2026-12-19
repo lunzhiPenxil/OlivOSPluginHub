@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOSPingTi",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivOSPingTi/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivOSPingTi-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "OlivOSPingTi.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivOSPingTi-v0/OlivOSPingTi.opk",
+      "size": 13279,
+      "sha256": "0a62a7edff86a82b78b555e1923c65b629448095fbdfb719a58a7b90723a74b2",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #569）",
+      "published_at": "2026-12-19T11:30:36Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#569（原作者可认领/下架）"
+}

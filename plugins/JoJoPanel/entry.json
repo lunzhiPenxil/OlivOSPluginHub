@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "JoJoPanel",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/JoJoPanel/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "JoJoPanel-v1.5.1",
+      "version": "1.5.1",
+      "svn": 1,
+      "asset_name": "JoJoPanel.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/JoJoPanel-v1.5.1/JoJoPanel.opk",
+      "size": 1043200,
+      "sha256": "e56ea974b0ae83e429d8eec60b560bd870d16ff060dcd89fb6ef84d8fc2b0a4e",
+      "changelog": "原论坛版本 v1.5.1 归档（论坛帖 #951）",
+      "published_at": "2026-12-19T11:27:37Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#951（原作者可认领/下架）"
+}

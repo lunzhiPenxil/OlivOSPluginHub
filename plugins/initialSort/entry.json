@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "initialSort",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/initialSort/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "initialSort-v1.0.4",
+      "version": "1.0.4",
+      "svn": 94,
+      "asset_name": "initialSort.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/initialSort-v1.0.4/initialSort.opk",
+      "size": 923,
+      "sha256": "e05759f5488cac3966b496865308585313e55c4a64944c8b2d1ed79d6f0f930f",
+      "changelog": "原论坛版本 v1.0.4 归档（论坛帖 #506）",
+      "published_at": "2026-12-19T11:27:28Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#506（原作者可认领/下架）"
+}

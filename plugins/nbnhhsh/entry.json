@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "nbnhhsh",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/nbnhhsh/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "nbnhhsh-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "nbnhhsh.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/nbnhhsh-v0/nbnhhsh.opk",
+      "size": 1467,
+      "sha256": "799b2a7c0154154a4d1b80fe5ede0025f262423ec51f19af0cd6bd31504b8a78",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #146）",
+      "published_at": "2026-12-19T11:28:59Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#146（原作者可认领/下架）"
+}

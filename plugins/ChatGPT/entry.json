@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "ChatGPT",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/ChatGPT/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "ChatGPT-v2.0.0",
+      "version": "2.0.0",
+      "svn": 1,
+      "asset_name": "ChatGPT.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/ChatGPT-v2.0.0/ChatGPT.opk",
+      "size": 2398,
+      "sha256": "3e54205f9901b9a26a4cd9124e4d043ab698e034d8003c2089d7352ae189e55a",
+      "changelog": "原论坛版本 v2.0.0 归档（论坛帖 #620）",
+      "published_at": "2026-12-19T11:19:12Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#620（原作者可认领/下架）"
+}

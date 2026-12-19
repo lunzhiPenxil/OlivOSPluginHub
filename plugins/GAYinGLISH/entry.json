@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAYinGLISH",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAYinGLISH/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAYinGLISH-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAYinGLISH.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAYinGLISH-v0/GAYinGLISH.opk",
+      "size": 2214,
+      "sha256": "d957c05f34d1d245c88aa5dd2309fac0b59849bbf6f7f255eb7111ff73e0ad6e",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #896）",
+      "published_at": "2026-12-19T11:26:31Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#896（原作者可认领/下架）"
+}

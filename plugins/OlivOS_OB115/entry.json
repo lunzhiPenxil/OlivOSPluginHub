@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOS_OB115",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivOS_OB115/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivOS_OB115-v0.0.2",
+      "version": "0.0.2",
+      "svn": 2,
+      "asset_name": "OlivOS_OB115.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivOS_OB115-v0.0.2/OlivOS_OB115.opk",
+      "size": 7711,
+      "sha256": "6641491fc2c4eaaa90ab2cf976b1050fd02867d89de8e6ec1b5992a2e4a616eb",
+      "changelog": "原论坛版本 v0.0.2 归档（论坛帖 #281）",
+      "published_at": "2026-12-19T11:30:26Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#281（原作者可认领/下架）"
+}

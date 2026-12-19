@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "MusicSearch",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/MusicSearch/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "MusicSearch-v0.2.2",
+      "version": "0.2.2",
+      "svn": 4,
+      "asset_name": "MusicSearch.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/MusicSearch-v0.2.2/MusicSearch.opk",
+      "size": 31283,
+      "sha256": "6c580e993d8122c82aa36fc035c92801491a1c4b5fd23380672a09898e649602",
+      "changelog": "原论坛版本 v0.2.2 归档（论坛帖 #906）",
+      "published_at": "2026-12-19T11:28:52Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#906（原作者可认领/下架）"
+}

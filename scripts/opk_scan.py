@@ -111,6 +111,9 @@ LEGACY_PY2_STDLIB_MODULES = frozenset(
     }
 )
 
+# 解释器内置模块（PyPy 等特定实现的运行时模块，不属于第三方依赖）
+INTERPRETER_BUILTIN_MODULES = frozenset({"__pypy__"})
+
 
 def _utc_now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -190,12 +193,23 @@ def _dotted_name(node: ast.AST) -> str | None:
     return None
 
 
+def _is_test_source_path(rel_path: str) -> bool:
+    parts = PurePosixPath(rel_path).parts
+    if not parts:
+        return False
+    filename = parts[-1].lower()
+    if filename.startswith("test_") or filename.endswith("_test.py"):
+        return True
+    return any(part.lower() in {"test", "tests"} for part in parts[:-1])
+
+
 def _analyze_python_source(
     rel_path: str,
     source: str,
     *,
     local_modules: set[str],
     dependency_namespaces: set[str],
+    collect_imports: bool = True,
 ) -> dict[str, Any]:
     """分析单个 .py 文件：导入（含可选保护）、危险调用、敏感路径、混淆、外联域名。"""
     result: dict[str, Any] = {
@@ -219,6 +233,8 @@ def _analyze_python_source(
     dep_lower = {ns.lower() for ns in dependency_namespaces}
 
     def record_import(module: str, optional: bool, lineno: int) -> None:
+        if not collect_imports:
+            return
         root = module.split(".")[0]
         if not root:
             return
@@ -227,6 +243,8 @@ def _analyze_python_source(
         if root in sys.stdlib_module_names or root in sys.builtin_module_names:
             return
         if root in LEGACY_PY2_STDLIB_MODULES:
+            return
+        if root in INTERPRETER_BUILTIN_MODULES:
             return
         if root in dependency_namespaces or root.lower() in dep_lower:
             return
@@ -670,6 +688,7 @@ def inspect_opk(
                 source,
                 local_modules=local_modules,
                 dependency_namespaces=dependency_namespaces,
+                collect_imports=not _is_test_source_path(name),
             )
             errors.extend(analysis["errors"])
             warnings.extend(analysis["warnings"])

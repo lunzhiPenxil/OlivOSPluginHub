@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "ChefChatAI",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/ChefChatAI/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "ChefChatAI-v1.18.4",
+      "version": "1.18.4",
+      "svn": 58,
+      "asset_name": "ChefChatAI.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/ChefChatAI-v1.18.4/ChefChatAI.opk",
+      "size": 925216,
+      "sha256": "f2de9d3686c69757b3e7950e9ee77fb88dbd34f36b6a11939b8ae780cb5327f9",
+      "changelog": "原论坛版本 v1.18.4 归档（论坛帖 #916）",
+      "published_at": "2026-12-19T11:19:29Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#916（原作者可认领/下架）"
+}

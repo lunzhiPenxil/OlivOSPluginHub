@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DailySignIn",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DailySignIn/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DailySignIn-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "DailySignIn.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DailySignIn-v1.0.0/DailySignIn.opk",
+      "size": 7181,
+      "sha256": "7a389f7d159758f5e06c2e8d4ffdd4d15adcd485989ed8e6214738ce2f0752dc",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #936）",
+      "published_at": "2026-12-19T11:20:30Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#936（原作者可认领/下架）"
+}

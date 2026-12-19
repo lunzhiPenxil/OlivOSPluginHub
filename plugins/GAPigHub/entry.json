@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAPigHub",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAPigHub/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAPigHub-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "GAPigHub.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAPigHub-v1.0.0/GAPigHub.opk",
+      "size": 9575,
+      "sha256": "b925e2dd326af8452e4941a08fd824ce6a58bbfbd910b49d6eae1ad229db3a0b",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #927）",
+      "published_at": "2026-12-19T11:24:55Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#927（原作者可认领/下架）"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "NucleusClock",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/NucleusClock/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "NucleusClock-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "NucleusClock.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/NucleusClock-v0.0.1/NucleusClock.opk",
+      "size": 4343,
+      "sha256": "8fd654759dc4902549c18439bde6ab609ce7738d2a6d9706cf4c50e553a36720",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #260）",
+      "published_at": "2026-12-19T11:29:48Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#260（原作者可认领/下架）"
+}

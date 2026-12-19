@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiWeibo",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiWeibo/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiWeibo-v1.0.1",
+      "version": "1.0.1",
+      "svn": 2,
+      "asset_name": "zhaiWeibo.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiWeibo-v1.0.1/zhaiWeibo.opk",
+      "size": 1574,
+      "sha256": "e0c39e55bcee80e6eb1421a18956fe38f986d63cdd8333e32d3280afa25011d8",
+      "changelog": "原论坛版本 v1.0.1 归档（论坛帖 #387）",
+      "published_at": "2026-12-19T11:39:54Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#387（原作者可认领/下架）"
+}

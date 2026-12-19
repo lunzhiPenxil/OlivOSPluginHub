@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Gensokyo",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Gensokyo/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Gensokyo-v2.0.0",
+      "version": "2.0.0",
+      "svn": 2,
+      "asset_name": "Gensokyo.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Gensokyo-v2.0.0/Gensokyo.opk",
+      "size": 107963,
+      "sha256": "264deee5d1d5ee39694f75755863687d9c09a929ec7784a3f06d4fc9709032bb",
+      "changelog": "原论坛版本 v2.0.0 归档（论坛帖 #935）",
+      "published_at": "2026-12-19T11:26:39Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#935（原作者可认领/下架）"
+}

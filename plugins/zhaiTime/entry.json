@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiTime",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiTime/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiTime-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "zhaiTime.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiTime-v1.0.0/zhaiTime.opk",
+      "size": 3465,
+      "sha256": "7a67d697f89aea3ac7166d91b640db8da99974d1c588a87adb7d55d5b8ea311b",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #360）",
+      "published_at": "2026-12-19T11:39:44Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#360（原作者可认领/下架）"
+}

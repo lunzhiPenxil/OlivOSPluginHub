@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "NEWS",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/NEWS/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "NEWS-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "NEWS.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/NEWS-v0/NEWS.opk",
+      "size": 852,
+      "sha256": "f0b68caf4023b8f824b1805063f5e898f7a574afaa056c53f18a1ea251b6309a",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #57）",
+      "published_at": "2026-12-19T11:29:15Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#57（原作者可认领/下架）"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "LeetcodeDailyProblem",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/LeetcodeDailyProblem/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "LeetcodeDailyProblem-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "LeetcodeDailyProblem.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/LeetcodeDailyProblem-v0/LeetcodeDailyProblem.opk",
+      "size": 19161,
+      "sha256": "605903dbabb63a1d83c4d3f8630f9454a87d59dcbba7fcc05a84d0a06ca6dc62",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #111）",
+      "published_at": "2026-12-19T11:27:54Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#111（原作者可认领/下架）"
+}

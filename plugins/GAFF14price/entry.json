@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAFF14price",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAFF14price/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAFF14price-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAFF14price.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAFF14price-v0/GAFF14price.opk",
+      "size": 5773,
+      "sha256": "fdae3165c24ed7bff17c07870a67e94ff44ea34315509ab41b57969d31ac154c",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #895）",
+      "published_at": "2026-12-19T11:23:45Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#895（原作者可认领/下架）"
+}

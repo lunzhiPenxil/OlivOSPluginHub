@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DouDiZhu",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DouDiZhu/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DouDiZhu-v1.1.1",
+      "version": "1.1.1",
+      "svn": 1,
+      "asset_name": "DouDiZhu.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DouDiZhu-v1.1.1/DouDiZhu.opk",
+      "size": 12199,
+      "sha256": "a1349f3f0938fee1db0a8d568f97c3f16d6c6e15525e6cb6d9b6940873d4a650",
+      "changelog": "原论坛版本 v1.1.1 归档（论坛帖 #577）",
+      "published_at": "2026-12-19T11:21:13Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#577（原作者可认领/下架）"
+}

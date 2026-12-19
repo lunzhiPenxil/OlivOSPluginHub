@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "coc_expansion",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/coc_expansion/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "coc_expansion-v0",
+      "version": "0",
+      "svn": 2,
+      "asset_name": "coc_expansion.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/coc_expansion-v0/coc_expansion.opk",
+      "size": 20321,
+      "sha256": "d5ee242151d83a5fd99476cdbabca434ef4b6977be4f10ba4c07545f78c404b5",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #318）",
+      "published_at": "2026-12-19T11:19:58Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#318（原作者可认领/下架）"
+}

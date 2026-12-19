@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "SiliconFlowAI",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/SiliconFlowAI/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "SiliconFlowAI-v0.0.01",
+      "version": "0.0.01",
+      "svn": 1,
+      "asset_name": "SiliconFlowAI.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/SiliconFlowAI-v0.0.01/SiliconFlowAI.opk",
+      "size": 16646,
+      "sha256": "3a4da7d04acb4628f1252f904a000054de81b878f34e92c44c0ff4cc552ea9c1",
+      "changelog": "原论坛版本 v0.0.01 归档（论坛帖 #910）",
+      "published_at": "2026-12-19T11:32:55Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#910（原作者可认领/下架）"
+}

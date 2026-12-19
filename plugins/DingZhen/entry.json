@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DingZhen",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DingZhen/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DingZhen-v1",
+      "version": "1",
+      "svn": 1,
+      "asset_name": "DingZhen.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DingZhen-v1/DingZhen.opk",
+      "size": 906,
+      "sha256": "163403d9ec0707618bc54aa87e6bb340255e69951635a9d222c127be4a55e405",
+      "changelog": "原论坛版本 v1 归档（论坛帖 #104）",
+      "published_at": "2026-12-19T11:21:06Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#104（原作者可认领/下架）"
+}

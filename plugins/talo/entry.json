@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "talo",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/talo/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "talo-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "talo.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/talo-v0.0.1/talo.opk",
+      "size": 16567,
+      "sha256": "578bc4b3ae06de1491705ca270cf764d71c94056231cbed0fd5237a014f7729a",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #392）",
+      "published_at": "2026-12-19T11:37:03Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#392（原作者可认领/下架）"
+}

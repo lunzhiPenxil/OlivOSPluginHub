@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "moliyun",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/moliyun/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "moliyun-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "moliyun.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/moliyun-v0/moliyun.opk",
+      "size": 1208,
+      "sha256": "dcc34d02eb6a953f69c8b66d74fde16c2696129c4196e40e668730ce8807c680",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #345）",
+      "published_at": "2026-12-19T11:28:45Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#345（原作者可认领/下架）"
+}

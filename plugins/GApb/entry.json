@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GApb",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GApb/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GApb-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GApb.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GApb-v0/GApb.opk",
+      "size": 2653,
+      "sha256": "dfaf3fca927c5024675deb50667862a1dd5c8280d45ccf53419cb2621b65d6a7",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #861）",
+      "published_at": "2026-12-19T11:24:47Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#861（原作者可认领/下架）"
+}

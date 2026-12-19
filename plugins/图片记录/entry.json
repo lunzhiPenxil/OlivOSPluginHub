@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "图片记录",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/图片记录/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "图片记录-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "图片记录.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/%E5%9B%BE%E7%89%87%E8%AE%B0%E5%BD%95-v0/default.opk",
+      "size": 2390,
+      "sha256": "239ef3d277530f474d383cb873207461a73b493fd10a8ec6eeb968c0e050b25e",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #684）",
+      "published_at": "2026-12-19T11:40:11Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#684（原作者可认领/下架）"
+}

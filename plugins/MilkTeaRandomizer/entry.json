@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "MilkTeaRandomizer",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/MilkTeaRandomizer/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "MilkTeaRandomizer-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "MilkTeaRandomizer.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/MilkTeaRandomizer-v1.0.0/MilkTeaRandomizer.opk",
+      "size": 9092,
+      "sha256": "7ef141193c4aaa5a1a7cf2f4365e86bebea5a14a2f256cf6d64618ac0ae30050",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #929）",
+      "published_at": "2026-12-19T11:28:16Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#929（原作者可认领/下架）"
+}

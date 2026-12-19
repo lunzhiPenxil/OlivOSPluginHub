@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiChanceCustomEdit",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiChanceCustomEdit/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiChanceCustomEdit-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "zhaiChanceCustomEdit.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiChanceCustomEdit-v1.0.0/zhaiChanceCustomEdit.opk",
+      "size": 4053,
+      "sha256": "28ae7ba83ffea68fd5368ab5730338aac9dafd109f7b8e009438e644b5e2154f",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #423）",
+      "published_at": "2026-12-19T11:38:51Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#423（原作者可认领/下架）"
+}

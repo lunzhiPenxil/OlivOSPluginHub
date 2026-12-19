@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "repeater",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/repeater/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "repeater-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "repeater.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/repeater-v0/repeater.opk",
+      "size": 5052,
+      "sha256": "870b23dbec8c0a6ee41dcec87f573e82563ea94c488c40180553e01dfcf710b2",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #346）",
+      "published_at": "2026-12-19T11:31:47Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#346（原作者可认领/下架）"
+}

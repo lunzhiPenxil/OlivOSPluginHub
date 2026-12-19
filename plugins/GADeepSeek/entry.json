@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GADeepSeek",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GADeepSeek/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GADeepSeek-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GADeepSeek.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GADeepSeek-v0/GADeepSeek.opk",
+      "size": 6812,
+      "sha256": "84cf3881cf6e9c202c8f50fb48f32aac5e0fd6aebf0afba7b43f32439109e0b8",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #885）",
+      "published_at": "2026-12-19T11:23:04Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#885（原作者可认领/下架）"
+}

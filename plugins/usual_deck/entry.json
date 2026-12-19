@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "usual_deck",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/usual_deck/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "usual_deck-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "usual_deck.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/usual_deck-v0/usual_deck.opk",
+      "size": 5049,
+      "sha256": "3373f85e861a4fe2831a6e4d201f995d3239ac5ef80f0849755ba11d15d69dff",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #390）",
+      "published_at": "2026-12-19T11:37:42Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#390（原作者可认领/下架）"
+}

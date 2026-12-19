@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiBlackList",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiBlackList/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiBlackList-v1.2.0",
+      "version": "1.2.0",
+      "svn": 6,
+      "asset_name": "zhaiBlackList.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiBlackList-v1.2.0/zhaiBlackList.opk",
+      "size": 4319,
+      "sha256": "99a0751f9f2588dc10fdaa476f820e7687dacf1be67f8a042e92dca76ad95b24",
+      "changelog": "原论坛版本 v1.2.0 归档（论坛帖 #391）",
+      "published_at": "2026-12-19T11:38:42Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#391（原作者可认领/下架）"
+}

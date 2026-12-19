@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAexcel",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAexcel/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAexcel-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAexcel.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAexcel-v0/GAexcel.opk",
+      "size": 3101,
+      "sha256": "5fe67d967cf6f7d967e8a786b8e9f809cb1cd0d4bb9a9fc1c67e05ec542765a3",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #841）",
+      "published_at": "2026-12-19T11:23:38Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#841（原作者可认领/下架）"
+}

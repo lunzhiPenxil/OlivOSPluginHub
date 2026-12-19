@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "三角洲数据查询",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/三角洲数据查询/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "三角洲数据查询-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "三角洲数据查询.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/%E4%B8%89%E8%A7%92%E6%B4%B2%E6%95%B0%E6%8D%AE%E6%9F%A5%E8%AF%A2-v0/default.opk",
+      "size": 2341,
+      "sha256": "6b0d2a68c37eac85d597e82cc9b38f3fffe153076f78303e887ee04a6bd023f1",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #867）",
+      "published_at": "2026-12-19T11:40:04Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#867（原作者可认领/下架）"
+}

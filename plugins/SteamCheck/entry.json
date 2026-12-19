@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "SteamCheck",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/SteamCheck/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "SteamCheck-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "SteamCheck.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/SteamCheck-v1.0.0/SteamCheck.opk",
+      "size": 5085,
+      "sha256": "c98752a49da743320d737061a8ee2aaa3c3721bfcbc0f55fa42a90c55191eda0",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #44）",
+      "published_at": "2026-12-19T11:36:56Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#44（原作者可认领/下架）"
+}

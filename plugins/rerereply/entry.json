@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "rerereply",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/rerereply/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "rerereply-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "rerereply.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/rerereply-v1.0.0/rerereply.opk",
+      "size": 1060,
+      "sha256": "59554eb721e6672507f7a235745d665657f0312ff7f0b326be8e84ae329917ee",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #583）",
+      "published_at": "2026-12-19T11:32:06Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#583（原作者可认领/下架）"
+}

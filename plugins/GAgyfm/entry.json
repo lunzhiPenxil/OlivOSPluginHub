@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAgyfm",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAgyfm/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAgyfm-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAgyfm.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAgyfm-v0/GAgyfm.opk",
+      "size": 1562,
+      "sha256": "a8f9bd92d6412f3fa7cfeb832434bcedcbc99e70a88f1fd2009c5fe297b27c3c",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #843）",
+      "published_at": "2026-12-19T11:24:00Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#843（原作者可认领/下架）"
+}

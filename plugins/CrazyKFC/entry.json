@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "CrazyKFC",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/CrazyKFC/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "CrazyKFC-v1",
+      "version": "1",
+      "svn": 1,
+      "asset_name": "CrazyKFC.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/CrazyKFC-v1/CrazyKFC.opk",
+      "size": 1902,
+      "sha256": "f5801e0312f45ac3195d8c9b0e5b69b456c551e149657b40a9ef38803ac26b82",
+      "changelog": "原论坛版本 v1 归档（论坛帖 #189）",
+      "published_at": "2026-12-19T11:20:14Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#189（原作者可认领/下架）"
+}

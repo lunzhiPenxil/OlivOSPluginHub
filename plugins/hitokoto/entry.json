@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "hitokoto",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/hitokoto/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "hitokoto-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "hitokoto.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/hitokoto-v0/hitokoto.opk",
+      "size": 1193,
+      "sha256": "e1f7ab97d0c720952e3b2c846612f485c6781a121271d4fcb6efb59861e67088",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #348）",
+      "published_at": "2026-12-19T11:26:57Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#348（原作者可认领/下架）"
+}

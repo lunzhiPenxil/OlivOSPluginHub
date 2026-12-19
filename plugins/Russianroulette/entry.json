@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Russianroulette",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Russianroulette/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Russianroulette-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "Russianroulette.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Russianroulette-v0.0.1/Russianroulette.opk",
+      "size": 1445,
+      "sha256": "dda316ad3575ecbf168a6ceb39b0c5f674b605804add43a0b7439dd840c21654",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #257）",
+      "published_at": "2026-12-19T11:32:24Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#257（原作者可认领/下架）"
+}

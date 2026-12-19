@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "fselement",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/fselement/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "fselement-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "fselement.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/fselement-v1.0.0/fselement.opk",
+      "size": 3958,
+      "sha256": "9f81e44dc247f93f27e08a0e93d5b94c349987539b68a20ec84ca9e7bf6f1193",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #534）",
+      "published_at": "2026-12-19T11:22:14Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#534（原作者可认领/下架）"
+}

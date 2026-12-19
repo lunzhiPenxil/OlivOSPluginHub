@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "coderun",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/coderun/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "coderun-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "coderun.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/coderun-v0/coderun.opk",
+      "size": 2230,
+      "sha256": "d04e95e53e1ad3b194927e990128cf0e8efa66284789cdc25ddbf343337d3b8a",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #421）",
+      "published_at": "2026-12-19T11:20:06Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#421（原作者可认领/下架）"
+}

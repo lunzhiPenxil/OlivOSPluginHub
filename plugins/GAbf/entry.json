@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAbf",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAbf/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAbf-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAbf.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAbf-v0/GAbf.opk",
+      "size": 2472,
+      "sha256": "4bc299d8ce5b4d8199da944f3d637a1073c85c52939086d15f2b9fa50e25bc8c",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #848）",
+      "published_at": "2026-12-19T11:22:55Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#848（原作者可认领/下架）"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiBangumi",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiBangumi/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiBangumi-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "zhaiBangumi.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiBangumi-v1.0.0/zhaiBangumi.opk",
+      "size": 1132,
+      "sha256": "eb623b87837fee68e54bd7dd0a82afcf622efef0d786515aca6e38be115f8e4f",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #375）",
+      "published_at": "2026-12-19T11:38:35Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#375（原作者可认领/下架）"
+}

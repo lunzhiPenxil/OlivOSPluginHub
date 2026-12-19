@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiSteam",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiSteam/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiSteam-v1.0.1",
+      "version": "1.0.1",
+      "svn": 2,
+      "asset_name": "zhaiSteam.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiSteam-v1.0.1/zhaiSteam.opk",
+      "size": 2159,
+      "sha256": "38def6f5534fa446df2a0d23bc12ad094c13e2645e9bb539ff7820dee59a2e0c",
+      "changelog": "原论坛版本 v1.0.1 归档（论坛帖 #419）",
+      "published_at": "2026-12-19T11:39:35Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#419（原作者可认领/下架）"
+}

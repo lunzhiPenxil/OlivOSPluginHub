@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivaSearch",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivaSearch/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivaSearch-v0",
+      "version": "0",
+      "svn": 0,
+      "published_at": "2026-12-19T12:28:58Z",
+      "asset_name": "OlivaSearch.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivaSearch-v0/OlivaSearch.opk",
+      "size": 3005,
+      "sha256": "76ab4b431cde58060689eabb48373beb480968ed279f7d08bb6b772b64594080",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #55，已修正 namespace 命名）"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#55（原作者可认领/下架）"
+}

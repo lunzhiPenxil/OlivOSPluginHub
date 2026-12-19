@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Weather",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Weather/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Weather-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "Weather.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Weather-v0/Weather.opk",
+      "size": 2958,
+      "sha256": "88777b0b1552ed69e305560a02cea339e066c83d1a1baeb4b32cc96252a630ed",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #156）",
+      "published_at": "2026-12-19T11:37:55Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#156（原作者可认领/下架）"
+}

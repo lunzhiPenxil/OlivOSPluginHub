@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DW_Level",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DW_Level/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DW_Level-v1.0.2",
+      "version": "1.0.2",
+      "svn": 2,
+      "asset_name": "DW_Level.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DW_Level-v1.0.2/DW_Level.opk",
+      "size": 6856,
+      "sha256": "3f334832c63fc4a96520afe6ff08c03bc2074d4d505ca6859f5849155bde7674",
+      "changelog": "原论坛版本 v1.0.2 归档（论坛帖 #537）",
+      "published_at": "2026-12-19T11:21:29Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#537（原作者可认领/下架）"
+}

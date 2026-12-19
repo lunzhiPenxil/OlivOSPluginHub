@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivaEmojiKitchen",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivaEmojiKitchen/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivaEmojiKitchen-v0.3.1",
+      "version": "0.3.1",
+      "svn": 13,
+      "asset_name": "OlivaEmojiKitchen.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivaEmojiKitchen-v0.3.1/OlivaEmojiKitchen.opk",
+      "size": 11396,
+      "sha256": "7fa800f4ff9dd6997fa47548d8cb48c21b1ae1ad912bc496b0796f80a467bd01",
+      "changelog": "原论坛版本 v0.3.1 归档（论坛帖 #43）",
+      "published_at": "2026-12-19T11:30:11Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#43（原作者可认领/下架）"
+}

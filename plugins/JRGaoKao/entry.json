@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "JRGaoKao",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/JRGaoKao/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "JRGaoKao-v1.0.2",
+      "version": "1.0.2",
+      "svn": 3,
+      "asset_name": "JRGaoKao.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/JRGaoKao-v1.0.2/JRGaoKao.opk",
+      "size": 5514,
+      "sha256": "669926b8190bcb148cf9f6f2673c67a377085e17fadb9c7b8baa93d516ecebf5",
+      "changelog": "原论坛版本 v1.0.2 归档（论坛帖 #426）",
+      "published_at": "2026-12-19T11:27:46Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#426（原作者可认领/下架）"
+}

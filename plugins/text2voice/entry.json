@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "text2voice",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/text2voice/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "text2voice-v0",
+      "version": "0",
+      "svn": 2,
+      "asset_name": "text2voice.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/text2voice-v0/text2voice.opk",
+      "size": 1220,
+      "sha256": "24a0f3f2baa061de166d94113ba1cd6def88407329b8f484f945ae3d3caed4b6",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #259）",
+      "published_at": "2026-12-19T11:37:16Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#259（原作者可认领/下架）"
+}

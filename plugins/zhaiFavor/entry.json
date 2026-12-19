@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiFavor",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiFavor/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiFavor-v1.0.2",
+      "version": "1.0.2",
+      "svn": 3,
+      "asset_name": "zhaiFavor.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiFavor-v1.0.2/zhaiFavor.opk",
+      "size": 3379,
+      "sha256": "5fbf21bbb66b913e4abb7f563e7ef56abd7fc0e32de636be430a94baadb9eacb",
+      "changelog": "原论坛版本 v1.0.2 归档（论坛帖 #409）",
+      "published_at": "2026-12-19T11:39:16Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#409（原作者可认领/下架）"
+}

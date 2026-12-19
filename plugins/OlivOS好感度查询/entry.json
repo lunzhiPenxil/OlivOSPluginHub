@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOS好感度查询",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivOS好感度查询/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivOS好感度查询-v0.0.2",
+      "version": "0.0.2",
+      "svn": 2,
+      "asset_name": "OlivOS好感度查询.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivOS%E5%A5%BD%E6%84%9F%E5%BA%A6%E6%9F%A5%E8%AF%A2-v0.0.2/OlivOS.opk",
+      "size": 2900472,
+      "sha256": "56837970b7a37bc2b7d6799a5753a32f4017dc37c4ed8b482a9ee0bf49892cc5",
+      "changelog": "原论坛版本 v0.0.2 归档（论坛帖 #242）",
+      "published_at": "2026-12-19T11:30:44Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#242（原作者可认领/下架）"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivaDraw",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivaDraw/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivaDraw-v0",
+      "version": "0",
+      "svn": 1,
+      "published_at": "2026-12-19T12:28:43Z",
+      "asset_name": "OlivaDraw.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivaDraw-v0/OlivaDraw.opk",
+      "size": 2973,
+      "sha256": "e8323d66b0a350a41b0001fd455a7846208652c362e89dafc21807fdc16facf2",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #64，已修正 namespace 命名）"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#64（原作者可认领/下架）"
+}

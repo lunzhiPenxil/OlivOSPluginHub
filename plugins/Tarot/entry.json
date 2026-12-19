@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Tarot",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Tarot/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Tarot-v2.0.0",
+      "version": "2.0.0",
+      "svn": 22,
+      "asset_name": "Tarot.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Tarot-v2.0.0/Tarot.opk",
+      "size": 30536,
+      "sha256": "c9215a49244aeda4f52c8cbe8bfee629d53df09be89d5e862c23cfd702388c52",
+      "changelog": "原论坛版本 v2.0.0 归档（论坛帖 #547）",
+      "published_at": "2026-12-19T11:37:08Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#547（原作者可认领/下架）"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAportscan",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAportscan/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAportscan-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "GAportscan.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAportscan-v0/GAportscan.opk",
+      "size": 3300,
+      "sha256": "25b2125b87f9add2809a97daebfa3898b2f2e6a2dc45c0d8895ae3ee83058eab",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #862）",
+      "published_at": "2026-12-19T11:25:14Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#862（原作者可认领/下架）"
+}

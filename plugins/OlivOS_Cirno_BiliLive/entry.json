@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivOS_Cirno_BiliLive",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivOS_Cirno_BiliLive/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivOS_Cirno_BiliLive-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "OlivOS_Cirno_BiliLive.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivOS_Cirno_BiliLive-v0/OlivOS_Cirno_BiliLive.opk",
+      "size": 7914,
+      "sha256": "c10b8dc221140d512bb8dc8509cd07a6847b19e9cbb519950724427e92d5a688",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #673）",
+      "published_at": "2026-12-19T11:30:18Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#673（原作者可认领/下架）"
+}

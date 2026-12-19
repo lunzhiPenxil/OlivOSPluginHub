@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "OlivaDiceFreecellBridge",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/OlivaDiceFreecellBridge/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "OlivaDiceFreecellBridge-v1.0.4",
+      "version": "1.0.4",
+      "svn": 1,
+      "asset_name": "OlivaDiceFreecellBridge.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/OlivaDiceFreecellBridge-v1.0.4/OlivaDiceFreecellBridge.opk",
+      "size": 2551,
+      "sha256": "483cc4bba1630dc1a002a9aec3ed79068a4a66043e7a3ac36d8be851f7de9c5f",
+      "changelog": "原论坛版本 v1.0.4 归档（论坛帖 #934）",
+      "published_at": "2026-12-19T11:29:56Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#934（原作者可认领/下架）"
+}

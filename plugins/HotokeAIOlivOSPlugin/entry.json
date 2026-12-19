@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "HotokeAIOlivOSPlugin",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/HotokeAIOlivOSPlugin/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "HotokeAIOlivOSPlugin-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "HotokeAIOlivOSPlugin.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/HotokeAIOlivOSPlugin-v1.0.0/HotokeAIOlivOSPlugin.opk",
+      "size": 1923,
+      "sha256": "0b36e5864bdb2c29670775953a0efd441288197399c5dffa05114342e5017203",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #354）",
+      "published_at": "2026-12-19T11:27:11Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#354（原作者可认领/下架）"
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "DeepseekAdvanced",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/DeepseekAdvanced/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "DeepseekAdvanced-v2.0.0",
+      "version": "2.0.0",
+      "svn": 6,
+      "asset_name": "DeepseekAdvanced.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/DeepseekAdvanced-v2.0.0/DeepseekAdvanced.opk",
+      "size": 34530,
+      "sha256": "58434885e17f529fd418ca22fc22702a6c5a2ffbb6b925d0e951c0ca89b1fdf8",
+      "changelog": "原论坛版本 v2.0.0 归档（论坛帖 #873）",
+      "published_at": "2026-12-19T11:20:38Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#873（原作者可认领/下架）"
+}

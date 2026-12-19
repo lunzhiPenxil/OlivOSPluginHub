@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "zhaiEpic",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/zhaiEpic/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "zhaiEpic-v1.0.2",
+      "version": "1.0.2",
+      "svn": 3,
+      "asset_name": "zhaiEpic.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/zhaiEpic-v1.0.2/zhaiEpic.opk",
+      "size": 1392,
+      "sha256": "03e873c21a9bd84bc93b472e5d5327b3ad39573586ab963c9ea1f9b368e6f5e9",
+      "changelog": "原论坛版本 v1.0.2 归档（论坛帖 #374）",
+      "published_at": "2026-12-19T11:39:07Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#374（原作者可认领/下架）"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "statustext",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/statustext/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "statustext-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "statustext.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/statustext-v0/statustext.opk",
+      "size": 1642,
+      "sha256": "9d6d17f04cf8f43f58fc91a7069eb3df3139d21fa1fcd1f0651eb1898734a8a9",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #397）",
+      "published_at": "2026-12-19T11:36:40Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#397（原作者可认领/下架）"
+}

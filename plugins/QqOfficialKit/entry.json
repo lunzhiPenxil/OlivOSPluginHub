@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "QqOfficialKit",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/QqOfficialKit/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "QqOfficialKit-v1.2.0",
+      "version": "1.2.0",
+      "svn": 2,
+      "asset_name": "QqOfficialKit.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/QqOfficialKit-v1.2.0/QqOfficialKit.opk",
+      "size": 133081,
+      "sha256": "20cbe4c8bcb05b7f62dd4db29b5eaa8d68c821244a3e88908a0573fdad38416d",
+      "changelog": "原论坛版本 v1.2.0 归档（论坛帖 #942）",
+      "published_at": "2026-12-19T11:31:21Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#942（原作者可认领/下架）"
+}

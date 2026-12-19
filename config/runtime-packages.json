@@ -51,6 +51,12 @@
       "platforms": ["all"]
     },
     {
+      "package": "urllib3",
+      "import_names": ["urllib3"],
+      "group": "core",
+      "platforms": ["all"]
+    },
+    {
       "package": "certifi",
       "import_names": ["certifi"],
       "group": "core",

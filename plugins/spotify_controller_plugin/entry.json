@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "spotify_controller_plugin",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/spotify_controller_plugin/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "spotify_controller_plugin-v1.0.0",
+      "version": "1.0.0",
+      "svn": 1,
+      "asset_name": "spotify_controller_plugin.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/spotify_controller_plugin-v1.0.0/spotify_controller_plugin.opk",
+      "size": 6286,
+      "sha256": "af0a90542f91c5e73b86b57a114e77cce494ef23bf12deab87598a3cec80669b",
+      "changelog": "原论坛版本 v1.0.0 归档（论坛帖 #901）",
+      "published_at": "2026-12-19T11:33:26Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#901（原作者可认领/下架）"
+}

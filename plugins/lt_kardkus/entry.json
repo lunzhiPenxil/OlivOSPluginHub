@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "lt_kardkus",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/lt_kardkus/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "lt_kardkus-v1.5.0",
+      "version": "1.5.0",
+      "svn": 1,
+      "asset_name": "lt_kardkus.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/lt_kardkus-v1.5.0/lt_kardkus.opk",
+      "size": 8893,
+      "sha256": "a17e6405e9299825a37d9911f25e0edb828802f2300e26e626edd8a84f2872a7",
+      "changelog": "原论坛版本 v1.5.0 归档（论坛帖 #830）",
+      "published_at": "2026-12-19T11:28:01Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#830（原作者可认领/下架）"
+}

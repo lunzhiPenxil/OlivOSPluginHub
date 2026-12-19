@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "HFweather",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/HFweather/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "HFweather-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "HFweather.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/HFweather-v0/HFweather.opk",
+      "size": 2498,
+      "sha256": "2f49ab26b322602b6345e3b138ba2c0ff3fd3dfd9edd7b509c5280c2fc819c85",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #402）",
+      "published_at": "2026-12-19T11:26:50Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#402（原作者可认领/下架）"
+}

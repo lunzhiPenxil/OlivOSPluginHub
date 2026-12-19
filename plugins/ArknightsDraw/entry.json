@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "ArknightsDraw",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/ArknightsDraw/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "ArknightsDraw-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "ArknightsDraw.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/ArknightsDraw-v0/ArknightsDraw.opk",
+      "size": 2270,
+      "sha256": "f9b0d643fa702add1210936b4962cd7c54a9ebdb1c178f8eb9187c983c56f26b",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #106）",
+      "published_at": "2026-12-19T11:19:06Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#106（原作者可认领/下架）"
+}

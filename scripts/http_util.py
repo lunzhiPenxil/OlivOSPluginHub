@@ -17,7 +17,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any, Callable, TypeVar
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import quote, urljoin, urlsplit
 
 from schema_validation import JsonLoadError, loads_strict
 
@@ -234,10 +234,12 @@ def github_raw_url(repository: str, ref: str, path: str) -> str:
     owner, repo = segments
     if repo.endswith(".git"):
         repo = repo[:-4]
-    clean_path = "/".join(seg for seg in path.split("/") if seg)
-    if not clean_path or ".." in clean_path.split("/"):
+    path_segments = [seg for seg in path.split("/") if seg]
+    if not path_segments or ".." in path_segments:
         raise HttpError(f"非法的仓库内路径: {path}")
-    return f"https://raw.githubusercontent.com/{owner}/{repo}/{ref}/{clean_path}"
+    encoded_ref = quote(str(ref), safe="/")
+    encoded_path = "/".join(quote(seg, safe="") for seg in path_segments)
+    return f"https://raw.githubusercontent.com/{owner}/{repo}/{encoded_ref}/{encoded_path}"
 
 
 def github_api_url(repository: str, suffix: str) -> str:

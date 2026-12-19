@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "demon",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/demon/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "demon-v0.0.1",
+      "version": "0.0.1",
+      "svn": 1,
+      "asset_name": "demon.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/demon-v0.0.1/demon.opk",
+      "size": 4057,
+      "sha256": "f29aee017a9beb9994ade7fc1566ac282f720d7c181d888159a8d3ce5beb970d",
+      "changelog": "原论坛版本 v0.0.1 归档（论坛帖 #611）",
+      "published_at": "2026-12-19T11:20:57Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#611（原作者可认领/下架）"
+}

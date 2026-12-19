@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "Favor_ninelamp",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/Favor_ninelamp/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "Favor_ninelamp-v0",
+      "version": "0",
+      "svn": 0,
+      "asset_name": "Favor_ninelamp.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/Favor_ninelamp-v0/Favor_ninelamp.opk",
+      "size": 30091,
+      "sha256": "1dd94dc6972e16d4ca1f774140f285355dbf4dbcd0b0dfcabf7b4ec58333cd1d",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #243）",
+      "published_at": "2026-12-19T11:22:05Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#243（原作者可认领/下架）"
+}

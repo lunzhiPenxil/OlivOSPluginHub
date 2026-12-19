@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "MinecraftRCON",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/MinecraftRCON/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "MinecraftRCON-v0",
+      "version": "0",
+      "svn": 1,
+      "asset_name": "MinecraftRCON.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/MinecraftRCON-v0/MinecraftRCON.opk",
+      "size": 8838,
+      "sha256": "eec049a6f722f77bb8f24866a145127f83b9074ae3e0ad66b723d5f76f015d2d",
+      "changelog": "原论坛版本 v0 归档（论坛帖 #868）",
+      "published_at": "2026-12-19T11:28:23Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#868（原作者可认领/下架）"
+}

@@ -382,6 +382,35 @@ class ValidateEntryTests(unittest.TestCase):
         self.assertEqual(code, 0, output)
         self.assertIn("可选", output)
 
+    def test_pypy_builtin_import_ignored(self) -> None:
+        fallback = (
+            "import sys\n"
+            "if hasattr(sys, 'pypy_version_info'):\n"
+            "    from __pypy__ import newlist_hint\n"
+        )
+        report = opk_scan.inspect_opk(
+            make_opk_bytes(extra_files={"vendor/msgpack/fallback.py": fallback}),
+            filename="ExamplePlugin.opk",
+            expected_namespace="ExamplePlugin",
+            require_exact_filename=True,
+        )
+        self.assertTrue(report["ok"], report)
+        self.assertNotIn("__pypy__", report["imports"]["required"])
+
+    def test_vendored_test_files_ignore_imports(self) -> None:
+        report = opk_scan.inspect_opk(
+            make_opk_bytes(
+                extra_files={
+                    "vendor/tests/test_sample.py": "import numpy\nfrom mock import patch\n"
+                }
+            ),
+            filename="ExamplePlugin.opk",
+            expected_namespace="ExamplePlugin",
+            require_exact_filename=True,
+        )
+        self.assertTrue(report["ok"], report)
+        self.assertEqual(report["imports"]["required"], {})
+
     def test_declared_non_whitelisted_required_fails(self) -> None:
         self.repo.add_plugin(
             dependency_python=[
@@ -464,6 +493,20 @@ class ValidateEntryTests(unittest.TestCase):
         else:
             # Windows 下 Python zipfile 会自动把 \ 规范为 /，无法在此复现 Linux 严格模式报错。
             self.assertTrue(strict["ok"], strict)
+
+    def test_github_raw_url_quotes_unicode_segments(self) -> None:
+        from http_util import github_raw_url
+
+        url = github_raw_url(
+            "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+            "7ff0f12",
+            "plugins/搜索/olivos-plugin.json",
+        )
+        self.assertEqual(
+            url,
+            "https://raw.githubusercontent.com/OlivOS-Team/OlivOSPluginArchive/7ff0f12/"
+            "plugins/%E6%90%9C%E7%B4%A2/olivos-plugin.json",
+        )
 
     def test_nested_opk_rejected(self) -> None:
         data = make_opk_bytes(extra_files={"inner.opk": b"PK\x03\x04dummy"})

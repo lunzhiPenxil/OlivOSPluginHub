@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "MemeNews",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/MemeNews/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "MemeNews-v1.4.2",
+      "version": "1.4.2",
+      "svn": 1,
+      "asset_name": "MemeNews.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/MemeNews-v1.4.2/MemeNews.opk",
+      "size": 185971,
+      "sha256": "af57a2c3939ef3ff7a3ca80c76c9d71e23de614bcfd5ef1a307bc421ef5623b6",
+      "changelog": "原论坛版本 v1.4.2 归档（论坛帖 #950）",
+      "published_at": "2026-12-19T11:28:08Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#950（原作者可认领/下架）"
+}

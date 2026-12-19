@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/registry-entry.schema.json",
+  "schema_version": 1,
+  "namespace": "GAJM",
+  "repository": "https://github.com/OlivOS-Team/OlivOSPluginArchive",
+  "manifest_path": "plugins/GAJM/olivos-plugin.json",
+  "manifest_ref": "407aa6be896a28823b97c11c64c0018640645cf6",
+  "trust_tier": "community",
+  "sync_policy": "pinned",
+  "status": "active",
+  "default_channel": "stable",
+  "compat_mode": true,
+  "releases": [
+    {
+      "channel": "stable",
+      "tag": "GAJM-v1.10.0",
+      "version": "1.10.0",
+      "svn": 43,
+      "asset_name": "GAJM.opk",
+      "download_url": "https://github.com/OlivOS-Team/OlivOSPluginArchive/releases/download/GAJM-v1.10.0/GAJM.opk",
+      "size": 5502838,
+      "sha256": "43910f5d1716beb8d2254195c4675a500b75aea06a7ed416458692a847809f20",
+      "changelog": "原论坛版本 v1.10.0 归档（论坛帖 #883）",
+      "published_at": "2026-12-19T11:24:17Z"
+    }
+  ],
+  "override": {
+    "direct_mirrors": []
+  },
+  "review_note": "论坛延伸归档：#883（原作者可认领/下架）"
+}
